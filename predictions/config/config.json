@@ -1,0 +1,12 @@
+{
+  "model_name"   : "XGBoost",
+  "target_var"   : "pr",
+  "input_path"   : "/media/vor_disk1/data/rtome/MachineLearning/aaa_CORDEX_ML_XGBoost_final_1000",
+  "output_path"  : "results",
+  "domain_path"  : "/media/vor_disk1/data/rtome/MachineLearning/aaa_CORDEX_ML_ADOMAINS",
+  "domain"       : "SA",
+  "train_exp"    : "Emulator_hist_future",
+  "pred_period"  : "future",
+  "pred_type"    : "imperfect",
+  "pred_model"   : "NorESM2-MM"
+}

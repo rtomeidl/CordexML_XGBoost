@@ -1,0 +1,11 @@
+{
+  "input_path"  : "/ec/res4/scratch/ptar/XGBoost/aDOMAINS",
+  "output_path" : "results",
+  "train_exp"   : "Emulator_hist_future",
+  "target_var"  : "pr",
+  "domain"      : "ALPS_domain",
+  "ml_model"    : "XGBoost",
+  "nepochs"     : 1000,
+  "cuda"        : "yes",
+  "predict"     : "yes"
+}
